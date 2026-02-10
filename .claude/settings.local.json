@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(flutter create:*)",
+      "Bash(where:*)",
+      "Bash(where.exe:*)",
+      "Bash(cmd /c \"where flutter 2>nul\")",
+      "Bash(powershell:*)",
+      "Bash(C:UserstjsehDownloadsflutterbinflutter.bat create . --project-name kockkock --platforms web)",
+      "Bash(cmd /c:*)",
+      "Bash(flutter --version:*)",
+      "WebFetch(domain:pub.dev)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(gh auth:*)",
+      "Bash(git -C c:AIKockKock status -u)",
+      "Bash(git -C c:AIKockKock add -A)",
+      "Bash(git -C c:AIKockKock status)",
+      "Bash(git init:*)",
+      "Bash(git -C:*)",
+      "Bash(git -C \"c:/AI/KockKock\" add -A)",
+      "Bash(git -C \"c:/AI/KockKock\" status)"
+    ]
+  }
+}
